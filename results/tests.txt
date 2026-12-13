@@ -1,0 +1,17 @@
+test_aba (test_recovery.Test.test_aba) ... ok
+test_abort_without_receipt (test_recovery.Test.test_abort_without_receipt) ... ok
+test_damaged_store (test_recovery.Test.test_damaged_store) ... ok
+test_expiry (test_recovery.Test.test_expiry) ... ok
+test_keeps_title (test_recovery.Test.test_keeps_title) ... ok
+test_no_lost_peer (test_recovery.Test.test_no_lost_peer) ... ok
+test_noop_closed (test_recovery.Test.test_noop_closed) ... ok
+test_noop_version_bump (test_recovery.Test.test_noop_version_bump) ... ok
+test_observable_duplicate (test_recovery.Test.test_observable_duplicate) ... ok
+test_same_hour_peer (test_recovery.Test.test_same_hour_peer) ... ok
+test_same_key_changed_payload (test_recovery.Test.test_same_key_changed_payload) ... ok
+test_silent_stale_write (test_recovery.Test.test_silent_stale_write) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.063s
+
+OK

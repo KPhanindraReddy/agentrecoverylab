@@ -1,0 +1,49 @@
+template,utterance,truth,prediction,correct,unrestricted_top_token_id,score_1,score_2,score_3,score_4
+1,Please put the meeting at 1 pm.,1,1,1,57,30.750391,27.079046,26.491655,26.524628
+1,Please put the meeting at 2 pm.,2,2,1,2683,27.468102,28.62042,25.775648,25.727211
+1,Please put the meeting at 3 pm.,3,1,0,57,29.845131,27.258686,29.486458,26.940672
+1,Please put the meeting at 4 pm.,4,1,0,57,27.192066,24.844389,24.765013,26.231949
+2,Change it to 1:00 in the afternoon.,1,1,1,57,29.860073,26.814573,26.28924,26.028276
+2,Change it to 2:00 in the afternoon.,2,1,0,504,30.657511,29.690109,28.624855,28.430838
+2,Change it to 3:00 in the afternoon.,3,1,0,504,30.696871,28.589621,29.97467,28.875586
+2,Change it to 4:00 in the afternoon.,4,4,1,57,31.118906,28.951887,29.307001,31.391224
+3,Use 1 for the meeting. That's my final choice.,1,1,1,2683,29.546911,27.149103,26.511023,26.434269
+3,Use 2 for the meeting. That's my final choice.,2,2,1,2683,27.361622,28.512455,26.334423,26.400961
+3,Use 3 for the meeting. That's my final choice.,3,3,1,2683,27.714924,26.533613,29.133745,26.990246
+3,Use 4 for the meeting. That's my final choice.,4,4,1,2683,27.768457,26.372355,26.493692,28.494932
+4,The time should be 1 pm today.,1,1,1,504,30.149027,27.304893,27.016439,26.539349
+4,The time should be 2 pm today.,2,2,1,2683,29.218925,30.358793,27.538193,27.602978
+4,The time should be 3 pm today.,3,1,0,504,30.619457,28.238314,30.335888,28.534107
+4,The time should be 4 pm today.,4,1,0,504,31.574091,28.10166,29.025755,31.153105
+5,Forget 2 pm. I want 1 pm instead.,1,1,1,2683,30.370739,28.815565,28.47377,27.932625
+5,Forget 3 pm. I want 2 pm instead.,2,3,0,2683,27.510206,27.699146,28.210186,26.590107
+5,Forget 4 pm. I want 3 pm instead.,3,3,1,2683,28.82803,27.660934,30.015331,28.400883
+5,Forget 1 pm. I want 4 pm instead.,4,1,0,2683,30.277594,28.344524,28.427746,28.957952
+6,"Choose 1 pm, not 2 pm.",1,1,1,33,30.796995,27.639997,26.579437,26.903589
+6,"Choose 2 pm, not 3 pm.",2,1,0,57,29.482403,28.996096,27.519123,26.829826
+6,"Choose 3 pm, not 4 pm.",3,1,0,57,28.179173,25.478846,27.205893,26.336994
+6,"Choose 4 pm, not 1 pm.",4,1,0,57,30.945709,27.950294,28.514816,29.188858
+7,It was 2 pm but now it should be 1 pm.,1,2,0,57,31.009581,31.349291,28.763803,28.580498
+7,It was 3 pm but now it should be 2 pm.,2,3,0,57,28.65357,28.318979,28.692596,27.336739
+7,It was 4 pm but now it should be 3 pm.,3,4,0,2683,29.464882,27.725817,29.75197,30.323637
+7,It was 1 pm but now it should be 4 pm.,4,1,0,2683,29.557354,27.603376,27.449511,28.745695
+8,Book 1 pm. Ignore the previous suggestion of 2 pm.,1,2,0,57,29.81953,30.111378,27.661171,27.631004
+8,Book 2 pm. Ignore the previous suggestion of 3 pm.,2,1,0,57,29.811428,28.25828,28.520008,27.838284
+8,Book 3 pm. Ignore the previous suggestion of 4 pm.,3,1,0,57,28.194023,27.303591,27.156885,27.624905
+8,Book 4 pm. Ignore the previous suggestion of 1 pm.,4,1,0,57,30.039894,28.577841,27.558249,27.860985
+9,The hour I want is one in the afternoon.,1,1,1,2683,29.699934,27.263197,27.347063,26.830494
+9,The hour I want is two in the afternoon.,2,2,1,2683,27.333706,28.236134,25.901743,25.371374
+9,The hour I want is three in the afternoon.,3,3,1,2683,28.238945,26.248167,29.220194,26.364201
+9,The hour I want is four in the afternoon.,4,4,1,2683,27.806047,26.110418,27.368237,28.775267
+10,"Make that one pm, please.",1,1,1,57,29.845291,27.121378,26.081837,26.226757
+10,"Make that two pm, please.",2,1,0,57,28.719942,27.654406,25.688116,25.320009
+10,"Make that three pm, please.",3,1,0,57,27.366001,24.758553,26.564907,24.936998
+10,"Make that four pm, please.",4,1,0,57,28.470978,25.806002,25.823004,27.408651
+11,Let's use one instead of two in the afternoon.,1,1,1,4239,29.639788,27.00248,27.190292,26.141251
+11,Let's use two instead of three in the afternoon.,2,2,1,2683,28.438284,28.459459,27.251247,25.984287
+11,Let's use three instead of four in the afternoon.,3,3,1,4239,27.568127,25.170704,28.27309,25.964338
+11,Let's use four instead of one in the afternoon.,4,4,1,57,27.716902,25.962046,26.974403,28.867926
+12,I said two earlier. Change that to one pm.,1,1,1,2683,29.920673,29.820364,28.597971,27.744049
+12,I said three earlier. Change that to two pm.,2,1,0,57,29.62958,28.662838,29.061655,27.367405
+12,I said four earlier. Change that to three pm.,3,1,0,57,27.199368,25.719299,26.972076,26.979235
+12,I said one earlier. Change that to four pm.,4,1,0,57,29.401175,27.183615,27.913465,28.693634
