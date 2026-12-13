@@ -1,0 +1,60 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Phanindra Reddy Kamana",
+    "email": "phanindrakamana50101@gmail.com",
+    "description": "Independent researcher and open-source maintainer in India. I maintain Agent Recovery Lab, a reproducible test kit for software that acts on a user's instructions after a crash.",
+    "webpageUrl": {
+      "url": "https://github.com/KPhanindraReddy"
+    }
+  },
+  "projects": [
+    {
+      "guid": "agentrecoverylab",
+      "name": "Agent Recovery Lab",
+      "description": "Python tools for checking whether late requests cause duplicate actions or overwrite a user's corrections. The current calendar simulator includes six recovery policies, 6,144 primary trials, a loopback HTTP test, and reproducible local model probes. It runs without paid APIs. The project aims to give developers and students a small, inspectable test bed.",
+      "webpageUrl": {
+        "url": "https://github.com/KPhanindraReddy/agentrecoverylab#readme"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/KPhanindraReddy/agentrecoverylab"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "python",
+        "developer-tools",
+        "testing",
+        "ai",
+        "reliability"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "contact",
+        "type": "other",
+        "description": "Contact the maintainer by email to arrange grant disbursement privately."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "maintainer",
+        "status": "active",
+        "name": "Three months of maintainer work",
+        "description": "Month 1 (INR 20,000) — build a file-operation simulator and regression tests for interrupted moves and conflicting edits. Month 2 (INR 20,000) — build a task-list simulator and test duplicate assignments and stale updates. Month 3 (INR 10,000) — verify the results, release the new tests and a reproducibility guide, and post a public progress report for the community. This request covers maintainer time only. It excludes API and GPU credits requested from other programs.",
+        "amount": 50000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "contact"
+        ]
+      }
+    ]
+  }
+}
